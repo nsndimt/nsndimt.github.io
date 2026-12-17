@@ -1,0 +1,5 @@
+// Variable overrides applied before the colour scheme is imported.
+//
+// just-the-docs 0.12 paints code blocks white and relies on a border instead.
+// Restore the light grey fill this site used before the upgrade.
+$code-background-color: $grey-lt-000;

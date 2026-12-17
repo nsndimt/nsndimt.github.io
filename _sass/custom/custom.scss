@@ -1,0 +1,11 @@
+// custom SCSS (or CSS) goes here
+
+// just-the-docs 0.12 draws code blocks white with a border; keep the light
+// grey fill this site used before the upgrade.
+div.highlight,
+figure.highlight,
+pre.highlight,
+.highlight pre,
+div.listingblock > div.content > pre {
+  background-color: $grey-lt-000;
+}
