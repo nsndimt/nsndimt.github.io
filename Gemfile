@@ -8,5 +8,5 @@ gem "bigdecimal"
 gem "logger"
 gem "ostruct"
 
-gem "just-the-docs", "0.8.1" # pinned to the current release
+gem "just-the-docs", "0.12.0" # pinned to the current release
 # gem "just-the-docs"        # always download the latest release
